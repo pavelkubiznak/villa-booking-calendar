@@ -699,6 +699,15 @@
     "stale": true
   },
   {
+    "uidh": "0e5b59ff3087de68",
+    "start": "2027-12-30",
+    "end": "2028-01-06",
+    "platform": "Booking.com",
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23",
+    "stale": false
+  },
+  {
     "uidh": "75f8ee15e5177604",
     "start": "2028-01-02",
     "end": "2028-01-16",
